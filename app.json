@@ -21,14 +21,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.codecks101.mytodoappdarktheme"
+      "package": "com.codecks101.mytodoapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": ["expo-router"],
     "extra": {
-      "router": {}
+      "router": {},
+      "eas": {
+        "projectId": "c3c74a79-c512-46ed-9f3b-c562d80bb41a"
+      }
     }
   }
 }
